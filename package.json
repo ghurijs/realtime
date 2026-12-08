@@ -50,7 +50,7 @@
     "LICENSE"
   ],
   "engines": {
-    "node": ">=20"
+    "node": ">=22.12"
   },
   "scripts": {
     "build": "tsup",
@@ -63,7 +63,7 @@
   },
   "peerDependencies": {
     "@ghuri/core": "^0.1.0-alpha.1",
-    "hono": "^4.13.0"
+    "hono": "^5.0.0"
   },
   "dependencies": {
     "ws": "^8.18.0"
@@ -75,12 +75,12 @@
     "@ghuri/core": "^0.1.0-alpha.1",
     "@ghuri/orm": "^0.1.0-alpha.0",
     "@ghuri/rest": "^0.1.0-alpha.0",
-    "@hono/node-server": "^2.1.0",
+    "@hono/node-server": "^2.1.11",
     "@types/node": "^24.0.0",
     "@types/ws": "^8.5.12",
     "better-sqlite3": "^13.1.1",
     "esbuild": "^0.27.7",
-    "hono": "^4.13.0",
+    "hono": "^5.0.0",
     "miniflare": "^4.20260730.0",
     "tsup": "^8.5.1",
     "typescript": "~5.9.3",
