@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.0-alpha.3
 
 - Hono 5: the `hono` peer and dev dependency is now `^5.0.0` and the `@hono/node-server` dev dependency `^2.1.11`, and
   `engines.node` is `>=22.12` (Hono 5 needs it). Apps must upgrade `hono` with this release.
